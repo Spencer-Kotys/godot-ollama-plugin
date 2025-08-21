@@ -14,3 +14,7 @@ export_credentials.cfg
 .mono/
 data_*/
 mono_crash.*.json
+ollama-plugin/addons/ollama/ollama.png.import
+ollama-plugin/addons/ollama/ollama_plugin.gd.uid
+ollama-plugin/addons/ollama/ollama_request.gd.uid
+ollama-plugin/test.gd.uid

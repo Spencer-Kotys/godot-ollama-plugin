@@ -1,0 +1,42 @@
+[gd_scene load_steps=3 format=3 uid="uid://dgntkg3pk771d"]
+
+[ext_resource type="Script" uid="uid://c46c1l3jqmeds" path="res://test.gd" id="1_8uh7m"]
+[ext_resource type="Script" uid="uid://byeaee3rj0pyv" path="res://addons/ollama/ollama_request.gd" id="1_37kl0"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_8uh7m")
+
+[node name="OllamaRequest" type="Node" parent="."]
+script = ExtResource("1_37kl0")
+metadata/_custom_type_script = "uid://byeaee3rj0pyv"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+offset_right = 1151.0
+offset_bottom = 646.0
+alignment = 1
+
+[node name="Label" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Enter prompt below"
+horizontal_alignment = 1
+
+[node name="LineEdit" type="LineEdit" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+expand_to_text_length = true
+
+[node name="Button" type="Button" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "Go"
+
+[node name="Label2" type="Label" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+text = "System response"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_button_pressed"]
